@@ -1,6 +1,6 @@
 # Collection design
 
-Start with a question a player might ask during a colony run. For Aramid the question is whether readily available fuel is worth spending on better clothing.
+Start with a question a player might ask during a colony run. For Aramid, the question is whether industrial chemistry can provide a practical armor-grade alternative to a textile whose supply depends on growing a rare fungus. Dyneema should remain the stronger option so both production routes have a purpose.
 
 ## Working decisions
 

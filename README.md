@@ -6,7 +6,7 @@ A collection of independently playable RimWorld mods. Each mod should give a col
 
 | Mod | Player choice | Stage |
 | --- | --- | --- |
-| [Aramid](mods/aramid/README.md) | Spend cloth, chemfuel and work on a protective textile, or save the fuel for other uses | Design |
+| [Aramid](mods/aramid/README.md) | Make armor-grade fabric industrially as an alternative to growing Dyneema | Design |
 
 ## Start here
 
