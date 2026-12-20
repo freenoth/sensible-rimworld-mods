@@ -1,0 +1,30 @@
+# Sensible RimWorld
+
+A collection of independently playable RimWorld mods. Each mod should give a colony a useful choice with a cost the player can understand.
+
+**Status** • Planning. No installable packages or Workshop releases yet.
+
+| Mod | Player choice | Stage |
+| --- | --- | --- |
+| [Aramid](mods/aramid/README.md) | Spend cloth, chemfuel and work on a protective textile, or save the fuel for other uses | Design |
+
+## Start here
+
+1. Read the [design principles](docs/design.md) and [contributor instructions](AGENTS.md).
+2. Pick a task from the [backlog](docs/backlog.md). Start with A01 for Aramid.
+3. Follow the [development guide](docs/development.md) and record [test results](docs/testing.md).
+4. Use the [release checklist](docs/releasing.md) for each individual mod.
+
+Run `python3 tools/check.py` from the repository root with Python 3.10 or newer. It needs no game installation. A successful check can include zero packages.
+
+## Repository layout
+
+| Path | Purpose |
+| --- | --- |
+| `docs/` | Shared decisions, work queue and procedures |
+| `mods/<slug>/README.md` | Design, scope and unresolved questions for one mod |
+| `mods/<slug>/package/` | Installable mod root, created with the first implementation |
+| `mods/<slug>/art/` | Optional editable artwork and provenance records |
+| `tools/` | Shared development utilities |
+
+Only the contents of a single package belong in its game mod folder. No shared runtime is planned. License selection is pending.

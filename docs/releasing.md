@@ -1,0 +1,22 @@
+# Steam Workshop release checklist
+
+Release one package at a time. The publication workflow has not yet been tested on this machine.
+
+## Before upload
+
+- Confirm the license, asset rights, author name, stable package ID and supported game versions.
+- Run offline checks and the full local test plan against a clean copy of the release candidate.
+- Prepare About/Preview.png, gameplay screenshots, credits and a short changelog.
+- Write the listing in English. Explain what the mod adds, where to find the bill, prerequisites, costs, dependencies, known issues and tested save behavior.
+- Review the staged package file list. Exclude development files, local paths and logs.
+
+## First publication
+
+1. Obtain explicit approval for upload and visibility. Confirm Steam is running under the intended account.
+2. Verify the current upload controls in RimWorld's Mods screen. Select the tested local package and review the listing before submitting.
+3. Record the item URL and preserve the generated About/PublishedFileId.txt for this package. Check it into Git after confirming ownership.
+4. Disable the local copy, subscribe and repeat the smoke test. Record the result and tag the verified commit, for example aramid/v0.1.0.
+
+## Updates
+
+Match the existing item ID before uploading. Record compatibility changes and keep the last verified package available for rollback. If the ID is missing or unexpected, stop and verify the listing.
