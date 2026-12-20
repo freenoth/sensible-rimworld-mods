@@ -1,0 +1,32 @@
+name: Mod idea
+description: Propose a player-facing problem and a possible solution.
+title: "[Idea]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Colony problem
+      description: What situation should this mod improve?
+    validations:
+      required: true
+  - type: textarea
+    id: vanilla
+    attributes:
+      label: Vanilla alternative
+      description: What can players do now, and when should it remain the better choice?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed player choice
+      description: Describe the benefit, cost and trade-off.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: References or constraints
+      description: Link relevant game data or note dependencies, licensing, and compatibility concerns.
+    validations:
+      required: false

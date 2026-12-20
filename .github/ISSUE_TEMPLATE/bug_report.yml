@@ -1,0 +1,41 @@
+name: Bug report
+description: Report a reproducible issue with a Sensible RimWorld mod or repository tool.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: Check the relevant mod page and search existing issues before filing.
+  - type: input
+    id: mod
+    attributes:
+      label: Mod or tool
+      placeholder: Aramid / tools/check.py
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: RimWorld and mod versions
+      description: Include the game build and the mod commit or Workshop version.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: Include the mod list and exact steps.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and observed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant error summary
+      description: Summarize errors. Do not upload full logs, saves, or private data.
+    validations:
+      required: false

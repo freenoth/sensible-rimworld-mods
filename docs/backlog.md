@@ -5,6 +5,7 @@ Work from top to bottom within a milestone. Use Idea → Ready → In progress �
 | ID | State | Outcome | Completion evidence |
 | --- | --- | --- | --- |
 | S01 | Done | Establish the repository | English guides, mod brief and offline checks committed |
+| S02 | Done | Prepare public repository conventions | Contribution, licensing, attribution and issue guidance documented |
 | A01 | Ready | Choose the first recipe and balance targets | Record bench, research, cost per unit, work and textile comparisons in the brief |
 | A02 | Ready | Build a local XML prototype after A01 | Unique package ID, metadata, material, bill and original item texture pass offline checks |
 | A03 | Ready | Test the production loop after A02 | Core-only test record covers crafting, apparel, missing inputs and reload |

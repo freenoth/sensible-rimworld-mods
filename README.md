@@ -15,6 +15,10 @@ A collection of independently playable RimWorld mods. Each mod should give a col
 3. Follow the [development guide](docs/development.md) and record [test results](docs/testing.md).
 4. Use the [release checklist](docs/releasing.md) for each individual mod.
 
+## Contributing
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request. Contributions must be original or clearly authorized, and must include any required attribution. The [code/XML license](LICENSE) and [artwork license](ASSETS-LICENSE.md) are separate.
+
 Run `python3 tools/check.py` from the repository root with Python 3.10 or newer. It needs no game installation. A successful check can include zero packages.
 
 ## Repository layout
@@ -27,4 +31,8 @@ Run `python3 tools/check.py` from the repository root with Python 3.10 or newer.
 | `mods/<slug>/art/` | Optional editable artwork and provenance records |
 | `tools/` | Shared development utilities |
 
-Only the contents of a single package belong in its game mod folder. No shared runtime is planned. License selection is pending.
+Only the contents of a single package belong in its game mod folder. No shared runtime is planned.
+
+## License
+
+Original source code and XML are available under the [MIT License](LICENSE). Original artwork is licensed separately under [CC BY 4.0](ASSETS-LICENSE.md). Third-party assets and RimWorld game content are not covered; see [asset and attribution records](ASSETS.md).

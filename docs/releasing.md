@@ -4,11 +4,12 @@ Release one package at a time. The publication workflow has not yet been tested 
 
 ## Before upload
 
-- Confirm the license, asset rights, author name, stable package ID and supported game versions.
+- Confirm the package's applicable license, asset rights and attribution records, author name, stable package ID and supported game versions.
 - Run offline checks and the full local test plan against a clean copy of the release candidate.
 - Prepare About/Preview.png, gameplay screenshots, credits and a short changelog.
 - Write the listing in English. Explain what the mod adds, where to find the bill, prerequisites, costs, dependencies, known issues and tested save behavior.
 - Review the staged package file list. Exclude development files, local paths and logs.
+- Ensure each bundled asset is original or authorized for redistribution, and that required credits are present in the package listing or credits file.
 
 ## First publication
 
