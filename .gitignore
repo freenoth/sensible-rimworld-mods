@@ -9,3 +9,5 @@ Thumbs.db
 *.rws
 /dist/
 /local-scripts/
+
+/local/
