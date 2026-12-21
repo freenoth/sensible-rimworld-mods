@@ -2,6 +2,10 @@
 
 Sensible RimWorld is a collection of standalone mods that add small, grounded improvements to RimWorld and make its systems feel a little more logical. Each mod focuses on one idea and can be used on its own.
 
+## Design principles
+
+The project aims to reduce avoidable frustration while keeping RimWorld's resource, time, skill and technology progression meaningful. Mods should make sensible actions possible when a colony has the means to perform them, with appropriate costs and requirements. They should fit the game's existing systems, preserve useful vanilla choices and avoid turning convenience into a free upgrade. The goal is a more coherent and comfortable game, not an easier one. See the [full design principles](docs/design.md).
+
 Aramid is the first mod in the collection. It adds an industrially produced fiber as an alternative to devilstrand for apparel and supported Combat Extended armor recipes.
 
 **Status** • Aramid is in preview for player testing. Production and recipe visibility have been checked in-game; full CE armor crafting and save/reload checks remain. No Workshop releases yet.
