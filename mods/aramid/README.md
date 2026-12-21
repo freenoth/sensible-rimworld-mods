@@ -1,42 +1,70 @@
 # Sensible RimWorld — Aramid
 
-Stage • Design. Package ID and release version unassigned.
+Stage • Prototype. Package ID: `SensibleRimWorld.Aramid`. Target: RimWorld 1.7.
 
 ## Player decision
 
-A colony wants to manufacture modern composite armor, but its protective textile supply depends on growing a rare fungus for a long time. Aramid is an industrially produced alternative to Dyneema: a colony can turn chemical feedstocks into armor-grade fabric instead of waiting for a crop. Dyneema should remain somewhat better, so growing it is still worthwhile when the colony can afford the time and space.
+Design goal: add an industrially produced protective textile alongside Devilstrand. Aramid uses ordinary cloth and chemical feedstocks, while Devilstrand remains available and retains stronger protection in several stats. This gives colonies two distinct ways to obtain material for apparel and armor.
 
 ## First playable version
 
-Add one textile and a repeatable industrial bill to a self-contained base-game package. The first recipe may use Chemfuel as an in-game chemical feedstock; A01 must settle the exact inputs, work and research gate. The material should be usable in ordinary stuffable apparel.
+Add one textile and a repeatable industrial bill to a self-contained base-game package. Aramid uses the vanilla `Fabric` stuff category, so ordinary stuffable apparel recipes can use it alongside other fabrics. Research requires both `FlakArmor` and `DrugProduction`, so the armor technology and chemical lab are available before manufacture.
 
-Combat Extended is the first compatibility target. When CE is installed, Aramid should be a valid alternative material for the intended composite armor recipes that currently rely on Dyneema. Keep CE optional: put its material stats and recipe compatibility in conditional XML patches, with no hard dependency or copied CE assets. Verify exact recipe and material definitions against the tested CE version before implementation. Do not claim compatibility for other armor mods until they are checked separately.
+Combat Extended is the first compatibility target. Its fixed-material recipes need parallel recipes because their existing bills specify Devilstrand directly. When CE is installed, conditional patches add Aramid to CE's `SoftArmor` category, apply CE material stats, and add alternate recipes for the composite vest and helmet, recon armor and helmet, powered marine armor and helmet, and Royalty cataphract and prestige armor sets. The six prestige alternatives preserve the Royalty gold and plasteel costs and use Aramid in place of the protective textile. Existing Devilstrand recipes remain available. CE is optional; the package has no hard dependency and includes no CE assets. These targets were checked against the local Combat Extended 1.7.4 install; runtime verification is still pending.
 
-**Recipe hypothesis** • Industrial chemical feedstocks → Aramid. The earlier cloth-and-Chemfuel batch is not a design requirement. During A01, inspect Core and CE production routes, choose a suitable existing bench and research prerequisite, and record a recipe that makes industrial production practical without making the crop obsolete.
+**Prototype recipe** • 20 Cloth + 40 Chemfuel + 2 Neutroamine → 20 Aramid at the DrugLab. Requires Crafting 6 and uses General Labor Speed; 6,000 work ticks. `SR_AramidProduction` costs 1,600 research and requires both `FlakArmor` and `DrugProduction`, which unlocks the lab. Cloth is the textile substrate; chemfuel and neutroamine support industrial chemical treatment. The batch's input market value is 134 silver (20 × 1.5 + 40 × 2.3 + 2 × 6), or 6.7 per Aramid; output market value is set to 6.7 per unit to avoid an obvious crafting resale surplus. Rebalance after a playtest.
 
 ## Balance worksheet
 
-Starting Core comparison: RimWorld 1.7.5041 rev1065, `Items_Resource_Stuff.xml`. Values below are base market values per unit, independent of apparel quality. Confirm the build and values again before implementation.
+Core comparison: RimWorld 1.7.5041 rev1065, `Items_Resource_Stuff.xml`. Values below are base market values and armor stats per unit, independent of apparel quality.
 
-| Vanilla def | Value | Design comparison |
-| --- | ---: | --- |
-| Cloth | 1.5 | Cheap everyday clothing |
-| Synthread | 4 | Synthetic textile benchmark |
-| DevilstrandCloth | 5.5 | Alternative to spending fuel |
-| Hyperweave | 9 | Upper benchmark for protection |
+| Material | Market value | Sharp | Blunt | Heat | Cold insulation | Heat insulation |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Synthread (blue synthetic cloth) | 4 | 0.94 | 0.26 | 0.90 | 22 | 22 |
+| Aramid (prototype) | 6.7 | 1.50 | 0.32 | 1.20 | 20 | 18 |
+| DevilstrandCloth | 5.5 | 1.40 | 0.36 | 3.00 | 20 | 24 |
+| Hyperweave | 9 | 2.00 | 0.54 | 2.88 | 26 | 26 |
 
-Dyneema is the direct gameplay benchmark; record its current definition and acquisition route in the target mod setup during A01. Price Aramid from its actual feedstock costs and labor. Test whether repeated crafting creates excessive resale profit.
+Aramid is tuned for sharp protection: it edges devilstrand on Sharp while staying below thrumbofur, and keeps lower Blunt and Heat protection than devilstrand. It beats synthread on all three armor factors but has weaker heat insulation. Hyperweave remains the far-future textile. Aramid costs more than devilstrand and requires industrial feedstocks, so it is a focused alternative rather than a universal upgrade. The input-cost estimate excludes work time and quality effects.
 
-Target armor-grade protection close to, but below, Dyneema. Compare both materials in the same CE composite armor recipes and compare identical normal-quality garments on the same pawn. Record sharp, blunt and heat protection, insulation, durability, mass, market value, recipe inputs and labor. Keep a clear reason to grow Dyneema, such as stronger protection or a more efficient recipe.
+In CE 1.7.4, the local Devilstrand CE material values are Sharp 0.50, Blunt 0.10, Heat 0.05 and Electric 0.05. Aramid is set to 0.55, 0.08, 0.04 and 0.04 respectively; CE categorizes both as `SoftArmor`. Its Sharp value remains below CE thrumbofur (0.75). Compare armor results in the same CE recipe and compare identical normal-quality garments on the same pawn. Record protection, insulation, durability, mass, market value, recipe inputs and labor.
 
 ## Acceptance tests
 
 - A researched colony can queue the industrial bill at the selected bench. An unresearched colony cannot produce it.
 - One bill consumes the declared inputs and yields the exact batch. Removing a required input blocks production.
 - A stockpile accepts Aramid and a tailor can use it in ordinary apparel.
-- With the target CE version active, Aramid is accepted by each selected composite armor recipe and produces armor with the intended CE material behavior. With CE absent, the core package loads without errors.
+- With CE 1.7.4 active, each alternate recipe appears and creates the intended item. Test composite vest/helmet, recon armor/helmet, marine armor/helmet, and (with Royalty) cataphract and prestige recon, marine and cataphract armor/helmet. With CE absent, the core package loads and the textile is usable in vanilla apparel.
 - Save and reload with the garment equipped and a partial stack in storage. Both retain the material without new errors.
 
 ## Open decisions
 
-A01 owns industrial inputs, recipe amounts, work, skill, unlock, comparison data, stats and price. A02 owns stable identifiers, the core material, original inventory icon and optional CE XML integration. A texture concept is a folded ochre fabric with a visible diagonal weave, readable at inventory scale.
+The Aramid item uses three original gold pixel-art stack textures: a diagonal-twill swatch (`_a`), a compact roll (`_b`) and a thicker roll (`_c`). Both rolls share the same diagonal, length and three-quarter viewing angle; `_c` has a visibly larger diameter. The swatch (`_a`) is unchanged. A dedicated menu icon reuses the swatch. `Graphic_StackCount` variants live in `Textures/Things/Item/Resource/SR_AramidCloth/`; the menu icon stays beside that folder. UI and world scaling remain at the default 1.0. RimWorld displays `_a` for a single item, `_b` for intermediate stacks and `_c` for a full stack. The user reviewed the in-game ground sprites and accepted this distribution; exact count bands are deferred unless requested again. The user has tested production and accepts the long bill as an intentional progression cost. Full CE armor crafting/output and save/reload remain to be verified. Third-party CE armor addons are outside this first compatibility pass.
+
+## Test record
+
+### Prototype static review — 2026-12-20
+
+- Commit: based on `9dc7431`; prototype changes are not committed yet.
+- Game: RimWorld 1.7.5041 rev1065. Combat Extended local package version 16.7.4.0.
+- Checks: `python3 tools/check.py` passed; XML syntax and relative Markdown links passed.
+- Not run: game load, bill visibility, CE runtime patching, crafting, equipped apparel, save/reload and visual icon review. A03 is in progress; these cases remain outstanding.
+
+### User in-game check — 2026-12-20
+
+- Research project and the initial CE alternate armor recipes appeared in the game UI.
+- The Aramid production bill was initially missing its 20 Cloth substrate. It now includes Cloth and has moved to the DrugLab; the revised bench and research gate need in-game verification.
+- CE alternate recipes were visible for composite armor and recon armor/headgear. Russian translations were added for the material, research and prestige armor recipe strings after the user noted inconsistent wording.
+- The in-game Aramid icon rendered green despite its warm tint. It now uses original gold stack textures; these replacements have not yet been checked in-game.
+- The screenshots showed the research node using RimWorld's generic icon and CE recipe labels/descriptions falling back to English. Added a dedicated Aramid menu icon, assigned it to the item and research project, and translated the CE recipe labels, descriptions and job strings. The user later confirmed that the research and recipe text appears in-game.
+- The user confirmed the corrected ResearchProjectDef loads and the textile icon appears on the research unlock and item dialog. Russian material/research wording was refined to say the fiber is made by treating ordinary cloth with industrial chemical reagents. Production and armor crafting still need runtime checks.
+- Ground stacks displayed red missing-texture markers. The `Graphic_StackCount` variants had been placed beside, rather than inside, their texture-named subfolder. Moved `_a/_b/_c` into `Textures/Things/Item/Resource/SR_AramidCloth/`; verify with a clean reinstall and in-game spawn test.
+- The user reported that Aramid appeared oversized in research/crafting UI while its ground stack variants changed only at one item and full stack. Returned `uiIconScale` and world `drawSize` to 1.0. The three stack variants are `_a` swatch, `_b` compact diagonal roll and `_c` thicker diagonal roll. The user confirmed that the ground sprites look good and accepted the built-in stack-count behavior: `_a` at 1, `_b` on intermediate stacks and `_c` at a full stack. Exact count bands remain deferred; the current XML graphic has no threshold setting.
+- Prestige recipes, the corrected production bill, save/reload behavior and late-game armor crafting remain unverified in-game.
+
+### User in-game production check — 2026-12-21
+
+- The user confirmed that the researched Aramid bill produces the textile, requires Crafting 6 and makes the expected recipes available.
+- The bill feels expensive and slow, but the user accepts that as appropriate for a late industrial textile.
+- The user did not report a current game build or complete mod order for this check. The earlier local baseline recorded above is RimWorld 1.7.5041 rev1065 with Combat Extended 1.7.4.0.
+- Still unverified: crafting every CE armor alternative, resulting apparel stats in game, and save/reload behavior.

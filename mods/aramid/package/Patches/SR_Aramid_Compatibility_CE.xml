@@ -1,0 +1,652 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Combat Extended</li>
+    </mods>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="SR_AramidCloth"]/stuffProps/categories</xpath>
+      <value>
+        <li>SoftArmor</li>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Combat Extended</li>
+    </mods>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="SR_AramidCloth"]/statBases</xpath>
+      <value>
+        <Bulk>0.05</Bulk>
+        <WornBulk>0.5</WornBulk>
+        <StuffPower_Armor_Electric>0.04</StuffPower_Armor_Electric>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Combat Extended</li>
+    </mods>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="SR_AramidCloth"]/statBases/StuffPower_Armor_Sharp</xpath>
+      <value>
+        <StuffPower_Armor_Sharp>0.55</StuffPower_Armor_Sharp>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Combat Extended</li>
+    </mods>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="SR_AramidCloth"]/statBases/StuffPower_Armor_Blunt</xpath>
+      <value>
+        <StuffPower_Armor_Blunt>0.08</StuffPower_Armor_Blunt>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Combat Extended</li>
+    </mods>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="SR_AramidCloth"]/statBases/StuffPower_Armor_Heat</xpath>
+      <value>
+        <StuffPower_Armor_Heat>0.04</StuffPower_Armor_Heat>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Combat Extended</li>
+    </mods>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs</xpath>
+      <value>
+        <RecipeDef>
+          <defName>SR_MakeCECompositeVest_Aramid</defName>
+          <label>make composite vest (aramid)</label>
+          <description>Make a Combat Extended composite vest using aramid fiber instead of devilstrand.</description>
+          <jobString>Making a composite vest with aramid fiber.</jobString>
+          <workAmount>10800</workAmount>
+          <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+          <workSkill>Crafting</workSkill>
+          <effectWorking>Smith</effectWorking>
+          <soundWorking>Recipe_Machining</soundWorking>
+          <recipeUsers>
+            <li>TableMachining</li>
+          </recipeUsers>
+          <researchPrerequisite>FlakArmor</researchPrerequisite>
+          <skillRequirements>
+            <Crafting>5</Crafting>
+          </skillRequirements>
+          <ingredients>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>Steel</li>
+                </thingDefs>
+              </filter>
+              <count>60</count>
+            </li>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>SR_AramidCloth</li>
+                </thingDefs>
+              </filter>
+              <count>20</count>
+            </li>
+          </ingredients>
+          <products>
+            <CE_Apparel_CompositeVest>1</CE_Apparel_CompositeVest>
+          </products>
+          <fixedIngredientFilter>
+            <thingDefs>
+              <li>Steel</li>
+              <li>SR_AramidCloth</li>
+            </thingDefs>
+          </fixedIngredientFilter>
+        </RecipeDef>
+
+        <RecipeDef>
+          <defName>SR_MakeCECompositeHelmet_Aramid</defName>
+          <label>make composite helmet (aramid)</label>
+          <description>Make a Combat Extended composite helmet using aramid fiber instead of devilstrand.</description>
+          <jobString>Making a composite helmet with aramid fiber.</jobString>
+          <workAmount>8000</workAmount>
+          <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+          <workSkill>Crafting</workSkill>
+          <effectWorking>Smith</effectWorking>
+          <soundWorking>Recipe_Machining</soundWorking>
+          <recipeUsers>
+            <li>TableMachining</li>
+          </recipeUsers>
+          <researchPrerequisite>FlakArmor</researchPrerequisite>
+          <ingredients>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>Steel</li>
+                </thingDefs>
+              </filter>
+              <count>30</count>
+            </li>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>SR_AramidCloth</li>
+                </thingDefs>
+              </filter>
+              <count>15</count>
+            </li>
+          </ingredients>
+          <products>
+            <Apparel_AdvancedHelmet>1</Apparel_AdvancedHelmet>
+          </products>
+          <fixedIngredientFilter>
+            <thingDefs>
+              <li>Steel</li>
+              <li>SR_AramidCloth</li>
+            </thingDefs>
+          </fixedIngredientFilter>
+        </RecipeDef>
+
+        <RecipeDef>
+          <defName>SR_MakeCEReconArmor_Aramid</defName>
+          <label>make recon armor (aramid)</label>
+          <description>Make Combat Extended recon armor using aramid fiber instead of devilstrand.</description>
+          <jobString>Making recon armor with aramid fiber.</jobString>
+          <workAmount>45000</workAmount>
+          <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+          <workSkill>Crafting</workSkill>
+          <effectWorking>Smith</effectWorking>
+          <soundWorking>Recipe_Machining</soundWorking>
+          <recipeUsers>
+            <li>FabricationBench</li>
+          </recipeUsers>
+          <researchPrerequisite>ReconArmor</researchPrerequisite>
+          <skillRequirements>
+            <Crafting>6</Crafting>
+          </skillRequirements>
+          <ingredients>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>ComponentSpacer</li>
+                </thingDefs>
+              </filter>
+              <count>3</count>
+            </li>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>Plasteel</li>
+                </thingDefs>
+              </filter>
+              <count>80</count>
+            </li>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>Uranium</li>
+                </thingDefs>
+              </filter>
+              <count>10</count>
+            </li>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>SR_AramidCloth</li>
+                </thingDefs>
+              </filter>
+              <count>40</count>
+            </li>
+          </ingredients>
+          <products>
+            <Apparel_ArmorRecon>1</Apparel_ArmorRecon>
+          </products>
+          <fixedIngredientFilter>
+            <thingDefs>
+              <li>ComponentSpacer</li>
+              <li>Plasteel</li>
+              <li>Uranium</li>
+              <li>SR_AramidCloth</li>
+            </thingDefs>
+          </fixedIngredientFilter>
+        </RecipeDef>
+
+        <RecipeDef>
+          <defName>SR_MakeCEReconHelmet_Aramid</defName>
+          <label>make recon helmet (aramid)</label>
+          <description>Make a Combat Extended recon helmet using aramid fiber instead of devilstrand.</description>
+          <jobString>Making a recon helmet with aramid fiber.</jobString>
+          <workAmount>15750</workAmount>
+          <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+          <workSkill>Crafting</workSkill>
+          <effectWorking>Smith</effectWorking>
+          <soundWorking>Recipe_Machining</soundWorking>
+          <recipeUsers>
+            <li>FabricationBench</li>
+          </recipeUsers>
+          <researchPrerequisite>ReconArmor</researchPrerequisite>
+          <skillRequirements>
+            <Crafting>6</Crafting>
+          </skillRequirements>
+          <ingredients>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>ComponentSpacer</li>
+                </thingDefs>
+              </filter>
+              <count>1</count>
+            </li>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>Plasteel</li>
+                </thingDefs>
+              </filter>
+              <count>30</count>
+            </li>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>SR_AramidCloth</li>
+                </thingDefs>
+              </filter>
+              <count>15</count>
+            </li>
+          </ingredients>
+          <products>
+            <Apparel_ArmorHelmetRecon>1</Apparel_ArmorHelmetRecon>
+          </products>
+          <fixedIngredientFilter>
+            <thingDefs>
+              <li>ComponentSpacer</li>
+              <li>Plasteel</li>
+              <li>SR_AramidCloth</li>
+            </thingDefs>
+          </fixedIngredientFilter>
+        </RecipeDef>
+
+        <RecipeDef>
+          <defName>SR_MakeCEPowerArmor_Aramid</defName>
+          <label>make marine armor (aramid)</label>
+          <description>Make Combat Extended powered marine armor using aramid fiber instead of devilstrand.</description>
+          <jobString>Making marine armor with aramid fiber.</jobString>
+          <workAmount>60000</workAmount>
+          <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+          <workSkill>Crafting</workSkill>
+          <effectWorking>Smith</effectWorking>
+          <soundWorking>Recipe_Machining</soundWorking>
+          <recipeUsers>
+            <li>FabricationBench</li>
+          </recipeUsers>
+          <researchPrerequisite>PoweredArmor</researchPrerequisite>
+          <skillRequirements>
+            <Crafting>7</Crafting>
+          </skillRequirements>
+          <ingredients>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>ComponentSpacer</li>
+                </thingDefs>
+              </filter>
+              <count>4</count>
+            </li>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>Plasteel</li>
+                </thingDefs>
+              </filter>
+              <count>100</count>
+            </li>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>Uranium</li>
+                </thingDefs>
+              </filter>
+              <count>20</count>
+            </li>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>SR_AramidCloth</li>
+                </thingDefs>
+              </filter>
+              <count>50</count>
+            </li>
+          </ingredients>
+          <products>
+            <Apparel_PowerArmor>1</Apparel_PowerArmor>
+          </products>
+          <fixedIngredientFilter>
+            <thingDefs>
+              <li>ComponentSpacer</li>
+              <li>Plasteel</li>
+              <li>Uranium</li>
+              <li>SR_AramidCloth</li>
+            </thingDefs>
+          </fixedIngredientFilter>
+        </RecipeDef>
+
+        <RecipeDef>
+          <defName>SR_MakeCEPowerHelmet_Aramid</defName>
+          <label>make marine helmet (aramid)</label>
+          <description>Make a Combat Extended powered marine helmet using aramid fiber instead of devilstrand.</description>
+          <jobString>Making a marine helmet with aramid fiber.</jobString>
+          <workAmount>21000</workAmount>
+          <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+          <workSkill>Crafting</workSkill>
+          <effectWorking>Smith</effectWorking>
+          <soundWorking>Recipe_Machining</soundWorking>
+          <recipeUsers>
+            <li>FabricationBench</li>
+          </recipeUsers>
+          <researchPrerequisite>PoweredArmor</researchPrerequisite>
+          <skillRequirements>
+            <Crafting>7</Crafting>
+          </skillRequirements>
+          <ingredients>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>ComponentSpacer</li>
+                </thingDefs>
+              </filter>
+              <count>1</count>
+            </li>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>Plasteel</li>
+                </thingDefs>
+              </filter>
+              <count>40</count>
+            </li>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>SR_AramidCloth</li>
+                </thingDefs>
+              </filter>
+              <count>20</count>
+            </li>
+          </ingredients>
+          <products>
+            <Apparel_PowerArmorHelmet>1</Apparel_PowerArmorHelmet>
+          </products>
+          <fixedIngredientFilter>
+            <thingDefs>
+              <li>ComponentSpacer</li>
+              <li>Plasteel</li>
+              <li>SR_AramidCloth</li>
+            </thingDefs>
+          </fixedIngredientFilter>
+        </RecipeDef>
+
+        <RecipeDef MayRequire="Ludeon.RimWorld.Royalty">
+          <defName>SR_MakeCECataphractArmor_Aramid</defName>
+          <label>make cataphract armor (aramid)</label>
+          <description>Make Combat Extended cataphract armor using aramid fiber instead of devilstrand.</description>
+          <jobString>Making cataphract armor with aramid fiber.</jobString>
+          <workAmount>75000</workAmount>
+          <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+          <workSkill>Crafting</workSkill>
+          <effectWorking>Smith</effectWorking>
+          <soundWorking>Recipe_Machining</soundWorking>
+          <recipeUsers>
+            <li>FabricationBench</li>
+          </recipeUsers>
+          <researchPrerequisite>CataphractArmor</researchPrerequisite>
+          <skillRequirements>
+            <Crafting>8</Crafting>
+          </skillRequirements>
+          <ingredients>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>ComponentSpacer</li>
+                </thingDefs>
+              </filter>
+              <count>6</count>
+            </li>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>Plasteel</li>
+                </thingDefs>
+              </filter>
+              <count>150</count>
+            </li>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>Uranium</li>
+                </thingDefs>
+              </filter>
+              <count>50</count>
+            </li>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>SR_AramidCloth</li>
+                </thingDefs>
+              </filter>
+              <count>60</count>
+            </li>
+          </ingredients>
+          <products>
+            <Apparel_ArmorCataphract>1</Apparel_ArmorCataphract>
+          </products>
+          <fixedIngredientFilter>
+            <thingDefs>
+              <li>ComponentSpacer</li>
+              <li>Plasteel</li>
+              <li>Uranium</li>
+              <li>SR_AramidCloth</li>
+            </thingDefs>
+          </fixedIngredientFilter>
+        </RecipeDef>
+
+        <RecipeDef MayRequire="Ludeon.RimWorld.Royalty">
+          <defName>SR_MakeCECataphractHelmet_Aramid</defName>
+          <label>make cataphract helmet (aramid)</label>
+          <description>Make a Combat Extended cataphract helmet using aramid fiber instead of devilstrand.</description>
+          <jobString>Making a cataphract helmet with aramid fiber.</jobString>
+          <workAmount>26250</workAmount>
+          <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+          <workSkill>Crafting</workSkill>
+          <effectWorking>Smith</effectWorking>
+          <soundWorking>Recipe_Machining</soundWorking>
+          <recipeUsers>
+            <li>FabricationBench</li>
+          </recipeUsers>
+          <researchPrerequisite>CataphractArmor</researchPrerequisite>
+          <skillRequirements>
+            <Crafting>8</Crafting>
+          </skillRequirements>
+          <ingredients>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>ComponentSpacer</li>
+                </thingDefs>
+              </filter>
+              <count>1</count>
+            </li>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>Plasteel</li>
+                </thingDefs>
+              </filter>
+              <count>50</count>
+            </li>
+            <li>
+              <filter>
+                <thingDefs>
+                  <li>SR_AramidCloth</li>
+                </thingDefs>
+              </filter>
+              <count>25</count>
+            </li>
+          </ingredients>
+          <products>
+            <Apparel_ArmorHelmetCataphract>1</Apparel_ArmorHelmetCataphract>
+          </products>
+          <fixedIngredientFilter>
+            <thingDefs>
+              <li>ComponentSpacer</li>
+              <li>Plasteel</li>
+              <li>SR_AramidCloth</li>
+            </thingDefs>
+          </fixedIngredientFilter>
+        </RecipeDef>
+
+        <RecipeDef MayRequire="Ludeon.RimWorld.Royalty">
+          <defName>SR_MakeCEPrestigeReconArmor_Aramid</defName>
+          <label>make prestige recon armor (aramid)</label>
+          <description>Make prestige recon armor using aramid fiber instead of devilstrand.</description>
+          <jobString>Making prestige recon armor with aramid fiber.</jobString>
+          <workAmount>90000</workAmount>
+          <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+          <workSkill>Crafting</workSkill>
+          <effectWorking>Smith</effectWorking>
+          <soundWorking>Recipe_Machining</soundWorking>
+          <recipeUsers><li>FabricationBench</li></recipeUsers>
+          <researchPrerequisite>ReconArmor</researchPrerequisite>
+          <skillRequirements><Crafting>8</Crafting></skillRequirements>
+          <ingredients>
+            <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>9</count></li>
+            <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>150</count></li>
+            <li><filter><thingDefs><li>SR_AramidCloth</li></thingDefs></filter><count>30</count></li>
+          </ingredients>
+          <products><Apparel_ArmorReconPrestige>1</Apparel_ArmorReconPrestige></products>
+          <fixedIngredientFilter><thingDefs><li>Gold</li><li>Plasteel</li><li>SR_AramidCloth</li></thingDefs></fixedIngredientFilter>
+        </RecipeDef>
+
+        <RecipeDef MayRequire="Ludeon.RimWorld.Royalty">
+          <defName>SR_MakeCEPrestigeReconHelmet_Aramid</defName>
+          <label>make prestige recon helmet (aramid)</label>
+          <description>Make a prestige recon helmet using aramid fiber instead of devilstrand.</description>
+          <jobString>Making a prestige recon helmet with aramid fiber.</jobString>
+          <workAmount>31500</workAmount>
+          <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+          <workSkill>Crafting</workSkill>
+          <effectWorking>Smith</effectWorking>
+          <soundWorking>Recipe_Machining</soundWorking>
+          <recipeUsers><li>FabricationBench</li></recipeUsers>
+          <researchPrerequisite>ReconArmor</researchPrerequisite>
+          <skillRequirements><Crafting>7</Crafting></skillRequirements>
+          <ingredients>
+            <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>4</count></li>
+            <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>70</count></li>
+            <li><filter><thingDefs><li>SR_AramidCloth</li></thingDefs></filter><count>15</count></li>
+          </ingredients>
+          <products><Apparel_ArmorHelmetReconPrestige>1</Apparel_ArmorHelmetReconPrestige></products>
+          <fixedIngredientFilter><thingDefs><li>Gold</li><li>Plasteel</li><li>SR_AramidCloth</li></thingDefs></fixedIngredientFilter>
+        </RecipeDef>
+
+        <RecipeDef MayRequire="Ludeon.RimWorld.Royalty">
+          <defName>SR_MakeCEPrestigeMarineArmor_Aramid</defName>
+          <label>make prestige marine armor (aramid)</label>
+          <description>Make prestige marine armor using aramid fiber instead of devilstrand.</description>
+          <jobString>Making prestige marine armor with aramid fiber.</jobString>
+          <workAmount>120000</workAmount>
+          <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+          <workSkill>Crafting</workSkill>
+          <effectWorking>Smith</effectWorking>
+          <soundWorking>Recipe_Machining</soundWorking>
+          <recipeUsers><li>FabricationBench</li></recipeUsers>
+          <researchPrerequisite>PoweredArmor</researchPrerequisite>
+          <skillRequirements><Crafting>9</Crafting></skillRequirements>
+          <ingredients>
+            <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>18</count></li>
+            <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>190</count></li>
+            <li><filter><thingDefs><li>SR_AramidCloth</li></thingDefs></filter><count>50</count></li>
+          </ingredients>
+          <products><Apparel_ArmorMarinePrestige>1</Apparel_ArmorMarinePrestige></products>
+          <fixedIngredientFilter><thingDefs><li>Gold</li><li>Plasteel</li><li>SR_AramidCloth</li></thingDefs></fixedIngredientFilter>
+        </RecipeDef>
+
+        <RecipeDef MayRequire="Ludeon.RimWorld.Royalty">
+          <defName>SR_MakeCEPrestigeMarineHelmet_Aramid</defName>
+          <label>make prestige marine helmet (aramid)</label>
+          <description>Make a prestige marine helmet using aramid fiber instead of devilstrand.</description>
+          <jobString>Making a prestige marine helmet with aramid fiber.</jobString>
+          <workAmount>42000</workAmount>
+          <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+          <workSkill>Crafting</workSkill>
+          <effectWorking>Smith</effectWorking>
+          <soundWorking>Recipe_Machining</soundWorking>
+          <recipeUsers><li>FabricationBench</li></recipeUsers>
+          <researchPrerequisite>PoweredArmor</researchPrerequisite>
+          <skillRequirements><Crafting>8</Crafting></skillRequirements>
+          <ingredients>
+            <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>9</count></li>
+            <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>90</count></li>
+            <li><filter><thingDefs><li>SR_AramidCloth</li></thingDefs></filter><count>20</count></li>
+          </ingredients>
+          <products><Apparel_ArmorMarineHelmetPrestige>1</Apparel_ArmorMarineHelmetPrestige></products>
+          <fixedIngredientFilter><thingDefs><li>Gold</li><li>Plasteel</li><li>SR_AramidCloth</li></thingDefs></fixedIngredientFilter>
+        </RecipeDef>
+
+        <RecipeDef MayRequire="Ludeon.RimWorld.Royalty">
+          <defName>SR_MakeCEPrestigeCataphractArmor_Aramid</defName>
+          <label>make prestige cataphract armor (aramid)</label>
+          <description>Make prestige cataphract armor using aramid fiber instead of devilstrand.</description>
+          <jobString>Making prestige cataphract armor with aramid fiber.</jobString>
+          <workAmount>150000</workAmount>
+          <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+          <workSkill>Crafting</workSkill>
+          <effectWorking>Smith</effectWorking>
+          <soundWorking>Recipe_Machining</soundWorking>
+          <recipeUsers><li>FabricationBench</li></recipeUsers>
+          <researchPrerequisite>CataphractArmor</researchPrerequisite>
+          <skillRequirements><Crafting>10</Crafting></skillRequirements>
+          <ingredients>
+            <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>18</count></li>
+            <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>260</count></li>
+            <li><filter><thingDefs><li>SR_AramidCloth</li></thingDefs></filter><count>60</count></li>
+          </ingredients>
+          <products><Apparel_ArmorCataphractPrestige>1</Apparel_ArmorCataphractPrestige></products>
+          <fixedIngredientFilter><thingDefs><li>Gold</li><li>Plasteel</li><li>SR_AramidCloth</li></thingDefs></fixedIngredientFilter>
+        </RecipeDef>
+
+        <RecipeDef MayRequire="Ludeon.RimWorld.Royalty">
+          <defName>SR_MakeCEPrestigeCataphractHelmet_Aramid</defName>
+          <label>make prestige cataphract helmet (aramid)</label>
+          <description>Make a prestige cataphract helmet using aramid fiber instead of devilstrand.</description>
+          <jobString>Making a prestige cataphract helmet with aramid fiber.</jobString>
+          <workAmount>52500</workAmount>
+          <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+          <workSkill>Crafting</workSkill>
+          <effectWorking>Smith</effectWorking>
+          <soundWorking>Recipe_Machining</soundWorking>
+          <recipeUsers><li>FabricationBench</li></recipeUsers>
+          <researchPrerequisite>CataphractArmor</researchPrerequisite>
+          <skillRequirements><Crafting>9</Crafting></skillRequirements>
+          <ingredients>
+            <li><filter><thingDefs><li>Gold</li></thingDefs></filter><count>9</count></li>
+            <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>75</count></li>
+            <li><filter><thingDefs><li>SR_AramidCloth</li></thingDefs></filter><count>25</count></li>
+          </ingredients>
+          <products><Apparel_ArmorHelmetCataphractPrestige>1</Apparel_ArmorHelmetCataphractPrestige></products>
+          <fixedIngredientFilter><thingDefs><li>Gold</li><li>Plasteel</li><li>SR_AramidCloth</li></thingDefs></fixedIngredientFilter>
+        </RecipeDef>
+      </value>
+    </match>
+  </Operation>
+</Patch>

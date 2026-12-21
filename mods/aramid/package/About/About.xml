@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Sensible Aramid — Industrial Fiber for Combat Extended</name>
+  <author>Aleksey Yakovlev</author>
+  <packageId>SensibleRimWorld.Aramid</packageId>
+  <modVersion>0.1.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Adds industrially produced aramid fiber as an alternative to devilstrand in supported Combat Extended armor recipes. Aramid can also be used as a textile for ordinary apparel without Combat Extended. Requires RimWorld 1.7; Combat Extended and Royalty are optional.</description>
+  <url>https://github.com/freenoth/sensible-rimworld</url>
+</ModMetaData>

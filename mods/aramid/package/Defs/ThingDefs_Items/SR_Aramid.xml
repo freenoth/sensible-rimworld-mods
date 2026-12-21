@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>SR_AramidCloth</defName>
+    <label>aramid fiber</label>
+    <description>Aramid fiber produced by treating ordinary cloth with industrial reagents. Its protective properties are comparable to devilstrand, making it an alternative for some armor recipes. It can also be used for ordinary apparel.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/SR_AramidCloth</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <drawSize>(1, 1)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Item/Resource/SR_AramidCloth_MenuIcon</uiIconPath>
+    <uiIconScale>1</uiIconScale>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <MarketValue>6.7</MarketValue>
+      <Mass>0.032</Mass>
+      <Flammability>0.55</Flammability>
+      <DeteriorationRate>2.5</DeteriorationRate>
+      <StuffPower_Armor_Sharp>1.50</StuffPower_Armor_Sharp>
+      <StuffPower_Armor_Blunt>0.32</StuffPower_Armor_Blunt>
+      <StuffPower_Armor_Heat>1.20</StuffPower_Armor_Heat>
+      <StuffPower_Insulation_Cold>20</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>18</StuffPower_Insulation_Heat>
+    </statBases>
+    <burnableByRecipe>true</burnableByRecipe>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <minRewardCount>20</minRewardCount>
+    <stuffProps>
+      <categories>
+        <li>Fabric</li>
+      </categories>
+      <commonality>0.08</commonality>
+      <color>(205,170,88)</color>
+      <statFactors>
+        <Flammability>0.55</Flammability>
+        <MaxHitPoints>1.5</MaxHitPoints>
+        <Beauty>2</Beauty>
+      </statFactors>
+    </stuffProps>
+    <thingCategories>
+      <li>Textiles</li>
+    </thingCategories>
+    <comps>
+      <li>
+        <compClass>CompColorable</compClass>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

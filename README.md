@@ -2,16 +2,16 @@
 
 A collection of independently playable RimWorld mods. Each mod should give a colony a useful choice with a cost the player can understand.
 
-**Status** • Planning. No installable packages or Workshop releases yet.
+**Status** • Aramid has an XML prototype. No Workshop releases yet.
 
 | Mod | Player choice | Stage |
 | --- | --- | --- |
-| [Aramid](mods/aramid/README.md) | Make armor-grade fabric industrially as an alternative to growing Dyneema | Design |
+| [Aramid](mods/aramid/README.md) | Produce armor-grade synthetic fiber industrially as an alternative to devilstrand | Prototype |
 
 ## Start here
 
 1. Read the [design principles](docs/design.md) and [contributor instructions](AGENTS.md).
-2. Pick a task from the [backlog](docs/backlog.md). Start with A01 for Aramid.
+2. Pick a task from the [backlog](docs/backlog.md). Aramid's XML prototype is built; A03 is the current task.
 3. Follow the [development guide](docs/development.md) and record [test results](docs/testing.md).
 4. Use the [release checklist](docs/releasing.md) for each individual mod.
 

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SR_MakeAramid.label>Произвести арамидное волокно</SR_MakeAramid.label>
+  <SR_MakeAramid.description>Обработать ткань химическим топливом и нейтроамином, чтобы получить арамидное волокно.</SR_MakeAramid.description>
+  <SR_MakeAramid.jobString>Производство арамидного волокна.</SR_MakeAramid.jobString>
+  <SR_MakeCECompositeVest_Aramid.label>Изготовить композитный жилет (арамид)</SR_MakeCECompositeVest_Aramid.label>
+  <SR_MakeCECompositeVest_Aramid.description>Изготовить композитный жилет Combat Extended из арамидного волокна вместо дьявлоткани.</SR_MakeCECompositeVest_Aramid.description>
+  <SR_MakeCECompositeVest_Aramid.jobString>Изготовление композитного жилета из арамидного волокна.</SR_MakeCECompositeVest_Aramid.jobString>
+  <SR_MakeCECompositeHelmet_Aramid.label>Изготовить композитный шлем (арамид)</SR_MakeCECompositeHelmet_Aramid.label>
+  <SR_MakeCECompositeHelmet_Aramid.description>Изготовить композитный шлем Combat Extended из арамидного волокна вместо дьявлоткани.</SR_MakeCECompositeHelmet_Aramid.description>
+  <SR_MakeCECompositeHelmet_Aramid.jobString>Изготовление композитного шлема из арамидного волокна.</SR_MakeCECompositeHelmet_Aramid.jobString>
+  <SR_MakeCEReconArmor_Aramid.label>Изготовить разведброню (арамид)</SR_MakeCEReconArmor_Aramid.label>
+  <SR_MakeCEReconArmor_Aramid.description>Изготовить разведброню Combat Extended из арамидного волокна вместо дьявлоткани.</SR_MakeCEReconArmor_Aramid.description>
+  <SR_MakeCEReconArmor_Aramid.jobString>Изготовление разведброни из арамидного волокна.</SR_MakeCEReconArmor_Aramid.jobString>
+  <SR_MakeCEReconHelmet_Aramid.label>Изготовить шлем разведчика (арамид)</SR_MakeCEReconHelmet_Aramid.label>
+  <SR_MakeCEReconHelmet_Aramid.description>Изготовить шлем разведчика Combat Extended из арамидного волокна вместо дьявлоткани.</SR_MakeCEReconHelmet_Aramid.description>
+  <SR_MakeCEReconHelmet_Aramid.jobString>Изготовление шлема разведчика из арамидного волокна.</SR_MakeCEReconHelmet_Aramid.jobString>
+  <SR_MakeCEPowerArmor_Aramid.label>Изготовить пехотную броню (арамид)</SR_MakeCEPowerArmor_Aramid.label>
+  <SR_MakeCEPowerArmor_Aramid.description>Изготовить пехотную броню Combat Extended из арамидного волокна вместо дьявлоткани.</SR_MakeCEPowerArmor_Aramid.description>
+  <SR_MakeCEPowerArmor_Aramid.jobString>Изготовление пехотной брони из арамидного волокна.</SR_MakeCEPowerArmor_Aramid.jobString>
+  <SR_MakeCEPowerHelmet_Aramid.label>Изготовить шлем пехотинца (арамид)</SR_MakeCEPowerHelmet_Aramid.label>
+  <SR_MakeCEPowerHelmet_Aramid.description>Изготовить шлем пехотинца Combat Extended из арамидного волокна вместо дьявлоткани.</SR_MakeCEPowerHelmet_Aramid.description>
+  <SR_MakeCEPowerHelmet_Aramid.jobString>Изготовление шлема пехотинца из арамидного волокна.</SR_MakeCEPowerHelmet_Aramid.jobString>
+  <SR_MakeCECataphractArmor_Aramid.label>Изготовить катафрактскую броню (арамид)</SR_MakeCECataphractArmor_Aramid.label>
+  <SR_MakeCECataphractArmor_Aramid.description>Изготовить катафрактскую броню Combat Extended из арамидного волокна вместо дьявлоткани.</SR_MakeCECataphractArmor_Aramid.description>
+  <SR_MakeCECataphractArmor_Aramid.jobString>Изготовление катафрактской брони из арамидного волокна.</SR_MakeCECataphractArmor_Aramid.jobString>
+  <SR_MakeCECataphractHelmet_Aramid.label>Изготовить катафрактский шлем (арамид)</SR_MakeCECataphractHelmet_Aramid.label>
+  <SR_MakeCECataphractHelmet_Aramid.description>Изготовить катафрактский шлем Combat Extended из арамидного волокна вместо дьявлоткани.</SR_MakeCECataphractHelmet_Aramid.description>
+  <SR_MakeCECataphractHelmet_Aramid.jobString>Изготовление катафрактского шлема из арамидного волокна.</SR_MakeCECataphractHelmet_Aramid.jobString>
+  <SR_MakeCEPrestigeReconArmor_Aramid.label>Изготовить роскошную разведброню (арамид)</SR_MakeCEPrestigeReconArmor_Aramid.label>
+  <SR_MakeCEPrestigeReconArmor_Aramid.description>Изготовить роскошную разведброню, заменив дьявлоткань арамидным волокном.</SR_MakeCEPrestigeReconArmor_Aramid.description>
+  <SR_MakeCEPrestigeReconArmor_Aramid.jobString>Изготовление роскошной разведброни из арамидного волокна.</SR_MakeCEPrestigeReconArmor_Aramid.jobString>
+  <SR_MakeCEPrestigeReconHelmet_Aramid.label>Изготовить роскошный разведшлем (арамид)</SR_MakeCEPrestigeReconHelmet_Aramid.label>
+  <SR_MakeCEPrestigeReconHelmet_Aramid.description>Изготовить роскошный разведшлем, заменив дьявлоткань арамидным волокном.</SR_MakeCEPrestigeReconHelmet_Aramid.description>
+  <SR_MakeCEPrestigeReconHelmet_Aramid.jobString>Изготовление роскошного разведшлема из арамидного волокна.</SR_MakeCEPrestigeReconHelmet_Aramid.jobString>
+  <SR_MakeCEPrestigeMarineArmor_Aramid.label>Изготовить роскошную пехотную броню (арамид)</SR_MakeCEPrestigeMarineArmor_Aramid.label>
+  <SR_MakeCEPrestigeMarineArmor_Aramid.description>Изготовить роскошную пехотную броню, заменив дьявлоткань арамидным волокном.</SR_MakeCEPrestigeMarineArmor_Aramid.description>
+  <SR_MakeCEPrestigeMarineArmor_Aramid.jobString>Изготовление роскошной пехотной брони из арамидного волокна.</SR_MakeCEPrestigeMarineArmor_Aramid.jobString>
+  <SR_MakeCEPrestigeMarineHelmet_Aramid.label>Изготовить роскошный шлем пехотинца (арамид)</SR_MakeCEPrestigeMarineHelmet_Aramid.label>
+  <SR_MakeCEPrestigeMarineHelmet_Aramid.description>Изготовить роскошный шлем пехотинца, заменив дьявлоткань арамидным волокном.</SR_MakeCEPrestigeMarineHelmet_Aramid.description>
+  <SR_MakeCEPrestigeMarineHelmet_Aramid.jobString>Изготовление роскошного шлема пехотинца из арамидного волокна.</SR_MakeCEPrestigeMarineHelmet_Aramid.jobString>
+  <SR_MakeCEPrestigeCataphractArmor_Aramid.label>Изготовить роскошную катафрактскую броню (арамид)</SR_MakeCEPrestigeCataphractArmor_Aramid.label>
+  <SR_MakeCEPrestigeCataphractArmor_Aramid.description>Изготовить роскошную катафрактскую броню, заменив дьявлоткань арамидным волокном.</SR_MakeCEPrestigeCataphractArmor_Aramid.description>
+  <SR_MakeCEPrestigeCataphractArmor_Aramid.jobString>Изготовление роскошной катафрактской брони из арамидного волокна.</SR_MakeCEPrestigeCataphractArmor_Aramid.jobString>
+  <SR_MakeCEPrestigeCataphractHelmet_Aramid.label>Изготовить роскошный катафрактский шлем (арамид)</SR_MakeCEPrestigeCataphractHelmet_Aramid.label>
+  <SR_MakeCEPrestigeCataphractHelmet_Aramid.description>Изготовить роскошный катафрактский шлем, заменив дьявлоткань арамидным волокном.</SR_MakeCEPrestigeCataphractHelmet_Aramid.description>
+  <SR_MakeCEPrestigeCataphractHelmet_Aramid.jobString>Изготовление роскошного катафрактского шлема из арамидного волокна.</SR_MakeCEPrestigeCataphractHelmet_Aramid.jobString>
+</LanguageData>
