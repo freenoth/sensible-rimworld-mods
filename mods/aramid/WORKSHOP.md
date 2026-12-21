@@ -43,7 +43,7 @@ This is an independent compatibility mod, not an official Combat Extended releas
 
 ## Credits and status
 
-This is a prototype. The XML package has passed offline checks, and research, recipe visibility and material display have been checked in-game. Crafting, save/reload and late-game armor tests are still outstanding. When reporting an issue, include the RimWorld version, mod list and relevant log excerpt.
+This preview has passed offline package checks. Research, production, recipe visibility and material display have been checked in-game. Full CE armor crafting, save/reload and late-game armor tests are still outstanding. When reporting an issue, include the RimWorld version, mod list and relevant log excerpt.
 
 Original XML and source are available under the MIT License. The Aramid textures and preview are original artwork released under CC BY 4.0; no RimWorld game art is redistributed.
 
@@ -96,7 +96,7 @@ Original XML and source are available under the MIT License. The Aramid textures
 
 ## Авторство и статус
 
-Это прототип. XML-пакет прошёл офлайн-проверки; в игре проверены исследование, отображение рецептов и материала. Проверки производства, сохранения/загрузки и поздней брони ещё не завершены. При сообщении об ошибке укажите версию RimWorld, список модов и относящийся к проблеме фрагмент лога.
+Это превью-версия для тестирования. XML-пакет прошёл офлайн-проверки; в игре проверены исследование, производство, отображение рецептов и материала. Полная проверка CE-брони, сохранения/загрузки и поздней брони ещё не завершена. При сообщении об ошибке укажите версию RimWorld, список модов и относящийся к проблеме фрагмент лога.
 
 Исходные XML-файлы и код доступны по лицензии MIT. Текстуры арамидного волокна и превью — оригинальные иллюстрации по лицензии CC BY 4.0; мод не распространяет изображения из RimWorld.
 

@@ -1,6 +1,6 @@
 # Sensible RimWorld — Aramid
 
-Stage • Prototype. Package ID: `SensibleRimWorld.Aramid`. Target: RimWorld 1.7.
+Stage • Preview for player testing. Package ID: `SensibleRimWorld.Aramid`. Target: RimWorld 1.7. Production and recipe visibility have been checked in-game; full CE armor crafting and save/reload are not yet verified.
 
 ## Player decision
 
@@ -12,7 +12,7 @@ Add one textile and a repeatable industrial bill to a self-contained base-game p
 
 Combat Extended is the first compatibility target. Its fixed-material recipes need parallel recipes because their existing bills specify Devilstrand directly. When CE is installed, conditional patches add Aramid to CE's `SoftArmor` category, apply CE material stats, and add alternate recipes for the composite vest and helmet, recon armor and helmet, powered marine armor and helmet, and Royalty cataphract and prestige armor sets. The six prestige alternatives preserve the Royalty gold and plasteel costs and use Aramid in place of the protective textile. Existing Devilstrand recipes remain available. CE is optional; the package has no hard dependency and includes no CE assets. These targets were checked against the local Combat Extended 1.7.4 install; runtime verification is still pending.
 
-**Prototype recipe** • 20 Cloth + 40 Chemfuel + 2 Neutroamine → 20 Aramid at the DrugLab. Requires Crafting 6 and uses General Labor Speed; 6,000 work ticks. `SR_AramidProduction` costs 1,600 research and requires both `FlakArmor` and `DrugProduction`, which unlocks the lab. Cloth is the textile substrate; chemfuel and neutroamine support industrial chemical treatment. The batch's input market value is 134 silver (20 × 1.5 + 40 × 2.3 + 2 × 6), or 6.7 per Aramid; output market value is set to 6.7 per unit to avoid an obvious crafting resale surplus. Rebalance after a playtest.
+**Preview recipe** • 20 Cloth + 40 Chemfuel + 2 Neutroamine → 20 Aramid at the DrugLab. Requires Crafting 6 and uses General Labor Speed; 6,000 work ticks. `SR_AramidProduction` costs 1,600 research and requires both `FlakArmor` and `DrugProduction`, which unlocks the lab. Cloth is the textile substrate; chemfuel and neutroamine support industrial chemical treatment. The batch's input market value is 134 silver (20 × 1.5 + 40 × 2.3 + 2 × 6), or 6.7 per Aramid; output market value is set to 6.7 per unit to avoid an obvious crafting resale surplus. The user has tested production and considers its cost and work time appropriate for a late industrial material.
 
 ## Balance worksheet
 
@@ -21,7 +21,7 @@ Core comparison: RimWorld 1.7.5041 rev1065, `Items_Resource_Stuff.xml`. Values b
 | Material | Market value | Sharp | Blunt | Heat | Cold insulation | Heat insulation |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Synthread (blue synthetic cloth) | 4 | 0.94 | 0.26 | 0.90 | 22 | 22 |
-| Aramid (prototype) | 6.7 | 1.50 | 0.32 | 1.20 | 20 | 18 |
+| Aramid (preview) | 6.7 | 1.50 | 0.32 | 1.20 | 20 | 18 |
 | DevilstrandCloth | 5.5 | 1.40 | 0.36 | 3.00 | 20 | 24 |
 | Hyperweave | 9 | 2.00 | 0.54 | 2.88 | 26 | 26 |
 
@@ -45,7 +45,7 @@ The Aramid item uses three original gold pixel-art stack textures: a diagonal-tw
 
 ### Prototype static review — 2026-12-20
 
-- Commit: based on `9dc7431`; prototype changes are not committed yet.
+- Review baseline: `9dc7431`; implementation was uncommitted at the time of this review and was later added in `e8d4c26`.
 - Game: RimWorld 1.7.5041 rev1065. Combat Extended local package version 16.7.4.0.
 - Checks: `python3 tools/check.py` passed; XML syntax and relative Markdown links passed.
 - Not run: game load, bill visibility, CE runtime patching, crafting, equipped apparel, save/reload and visual icon review. A03 is in progress; these cases remain outstanding.
@@ -60,7 +60,7 @@ The Aramid item uses three original gold pixel-art stack textures: a diagonal-tw
 - The user confirmed the corrected ResearchProjectDef loads and the textile icon appears on the research unlock and item dialog. Russian material/research wording was refined to say the fiber is made by treating ordinary cloth with industrial chemical reagents. Production and armor crafting still need runtime checks.
 - Ground stacks displayed red missing-texture markers. The `Graphic_StackCount` variants had been placed beside, rather than inside, their texture-named subfolder. Moved `_a/_b/_c` into `Textures/Things/Item/Resource/SR_AramidCloth/`; verify with a clean reinstall and in-game spawn test.
 - The user reported that Aramid appeared oversized in research/crafting UI while its ground stack variants changed only at one item and full stack. Returned `uiIconScale` and world `drawSize` to 1.0. The three stack variants are `_a` swatch, `_b` compact diagonal roll and `_c` thicker diagonal roll. The user confirmed that the ground sprites look good and accepted the built-in stack-count behavior: `_a` at 1, `_b` on intermediate stacks and `_c` at a full stack. Exact count bands remain deferred; the current XML graphic has no threshold setting.
-- Prestige recipes, the corrected production bill, save/reload behavior and late-game armor crafting remain unverified in-game.
+- At the time of this check, the corrected production bill, save/reload behavior and late-game armor crafting remained unverified; see the later production check below.
 
 ### User in-game production check — 2026-12-21
 

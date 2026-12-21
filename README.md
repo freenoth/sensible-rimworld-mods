@@ -1,17 +1,19 @@
 # Sensible RimWorld
 
-A collection of independently playable RimWorld mods. Each mod should give a colony a useful choice with a cost the player can understand.
+Sensible RimWorld is a collection of standalone mods that add small, grounded improvements to RimWorld and make its systems feel a little more logical. Each mod focuses on one idea and can be used on its own.
 
-**Status** • Aramid has an XML prototype. No Workshop releases yet.
+Aramid is the first mod in the collection. It adds an industrially produced fiber as an alternative to devilstrand for apparel and supported Combat Extended armor recipes.
+
+**Status** • Aramid is in preview for player testing. Production and recipe visibility have been checked in-game; full CE armor crafting and save/reload checks remain. No Workshop releases yet.
 
 | Mod | Player choice | Stage |
 | --- | --- | --- |
-| [Aramid](mods/aramid/README.md) | Produce armor-grade synthetic fiber industrially as an alternative to devilstrand | Prototype |
+| [Aramid](mods/aramid/README.md) | Produce armor-grade synthetic fiber industrially as an alternative to devilstrand | Preview |
 
 ## Start here
 
 1. Read the [design principles](docs/design.md) and [contributor instructions](AGENTS.md).
-2. Pick a task from the [backlog](docs/backlog.md). Aramid's XML prototype is built; A03 is the current task.
+2. Pick a task from the [backlog](docs/backlog.md). Aramid is in preview testing; A03 is the current task.
 3. Follow the [development guide](docs/development.md) and record [test results](docs/testing.md).
 4. Use the [release checklist](docs/releasing.md) for each individual mod.
 
